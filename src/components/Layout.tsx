@@ -165,10 +165,10 @@ export default function Layout({ children, currentPage, onNavigate }: LayoutProp
 
       {/* Footer */}
       <footer className="hidden md:block text-center py-6 text-xs text-[var(--text-muted)]">
-        彭启轩
+        辰轩
       </footer>
       <footer className="md:hidden text-center pb-24 pt-2 text-xs text-[var(--text-muted)]">
-        彭启轩
+        辰轩
       </footer>
     </div>
   )
